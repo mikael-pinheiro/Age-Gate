@@ -1,0 +1,1 @@
+- [Static HTML landing pages in react-vite artifacts](static-html-landing-page.md) — for a single pre-existing static HTML page, replace index.html directly and delete src/, skip the design subagent.
